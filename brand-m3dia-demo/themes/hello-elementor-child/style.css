@@ -18,8 +18,9 @@ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
  * Use this file only for styling Elementor Free can't handle.
  */
 
- /* Header "Get a Quote" button (menu item with class nav-cta) */
-.site-header .site-navigation ul.menu li.nav-cta > a {
+/* Header "Get a Quote" button (menu item with class nav-cta), desktop and mobile menus */
+.site-header .site-navigation ul.menu li.nav-cta > a,
+.site-header .site-navigation-dropdown ul.menu li.nav-cta > a {
 	background-color: #F59E0B;
 	color: #0B1F3A;
 	font-weight: 600;
@@ -28,7 +29,35 @@ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
 }
 
 .site-header .site-navigation ul.menu li.nav-cta > a:hover,
-.site-header .site-navigation ul.menu li.nav-cta > a:focus-visible {
+.site-header .site-navigation ul.menu li.nav-cta > a:focus-visible,
+.site-header .site-navigation-dropdown ul.menu li.nav-cta > a:hover,
+.site-header .site-navigation-dropdown ul.menu li.nav-cta > a:focus-visible {
 	background-color: #D97706;
 	color: #0B1F3A;
+}
+
+
+/* Header: site title */
+.site-header .site-title a {
+	color: #0B1F3A;
+}
+
+/* Header: menu links, excluding the Get a Quote button */
+.site-header .site-navigation ul.menu li:not(.nav-cta) > a,
+.site-header .site-navigation-dropdown ul.menu li:not(.nav-cta) > a {
+	color: #1E293B;
+}
+
+/* Header: hover, keyboard focus, and the current page */
+.site-header .site-navigation ul.menu li:not(.nav-cta) > a:hover,
+.site-header .site-navigation ul.menu li:not(.nav-cta) > a:focus-visible,
+.site-header .site-navigation-dropdown ul.menu li:not(.nav-cta) > a:hover,
+.site-header .site-navigation-dropdown ul.menu li:not(.nav-cta) > a:focus-visible {
+	color: #2563EB;
+}
+
+.site-header .site-navigation ul.menu li.current-menu-item:not(.nav-cta) > a,
+.site-header .site-navigation-dropdown ul.menu li.current-menu-item:not(.nav-cta) > a {
+	color: #2563EB;
+	font-weight: 600;
 }
