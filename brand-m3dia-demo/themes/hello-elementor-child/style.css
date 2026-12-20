@@ -65,3 +65,23 @@ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
 	color: #2563EB;
 	font-weight: 600;
 }
+
+/* Mobile menu: hover and keyboard focus */
+.site-header .site-navigation-dropdown ul.menu li:not(.nav-cta) > a:hover,
+.site-header .site-navigation-dropdown ul.menu li:not(.nav-cta) > a:focus-visible {
+	background-color: #F8FAFC;
+}
+
+/* Mobile menu: current page (replaces Hello's default dark gray) */
+.site-header .site-navigation-dropdown ul.menu li.current-menu-item:not(.nav-cta) > a {
+	background-color: #EFF6FF;
+	color: #2563EB;
+	font-weight: 600;
+}
+
+/* Mobile menu: Get a Quote as a full-width row */
+.site-header .site-navigation-dropdown ul.menu li.nav-cta > a {
+	border-radius: 0;
+	padding: 20px;
+	text-align: center;
+}
