@@ -40,6 +40,10 @@ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
 /* Header: site title */
 .site-header .site-title a {
 	color: #0B1F3A;
+	font-family: 'Plus Jakarta Sans', sans-serif;
+	font-size: 22px;
+	font-weight: 700;
+	text-decoration: none;
 }
 
 /* Header: menu links, excluding the Get a Quote button */
