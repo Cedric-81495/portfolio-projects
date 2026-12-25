@@ -85,3 +85,29 @@ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
 	padding: 20px;
 	text-align: center;
 }
+
+/* Footer: vertical spacing (Hello's footer settings have no padding option) */
+#site-footer {
+	padding-top: 48px;
+	padding-bottom: 32px;
+}
+
+/* Footer menu: hover and keyboard focus */
+#site-footer .site-navigation a:hover,
+#site-footer .site-navigation a:focus-visible {
+	color: #F8FAFC;
+}
+
+/* Footer: copyright on its own full-width row, with a divider line above it */
+#site-footer .footer-inner {
+	flex-wrap: wrap;
+}
+
+#site-footer .copyright {
+	flex-basis: 100%;
+	width: 100%;
+	margin-top: 24px;
+	padding-top: 24px;
+	border-top: 1px solid #1E3A64;
+	text-align: left;
+}
