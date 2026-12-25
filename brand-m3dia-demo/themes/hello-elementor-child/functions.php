@@ -20,11 +20,16 @@ function bm3_child_enqueue_styles() {
 	$parent_handles = array( 'hello-elementor', 'hello-elementor-theme-style' );
 	$deps           = array_values( array_filter( $parent_handles, 'wp_style_is' ) );
 
+	// Use the stylesheet's last-modified time as its version, so browsers
+	// download the new file whenever it changes. Fall back to the theme version.
+	$style_path = get_stylesheet_directory() . '/style.css';
+	$version    = file_exists( $style_path ) ? (string) filemtime( $style_path ) : BM3_CHILD_VERSION;
+
 	wp_enqueue_style(
 		'bm3-child-style',
 		get_stylesheet_uri(),
 		$deps,
-		BM3_CHILD_VERSION
+		$version
 	);
 }
 add_action( 'wp_enqueue_scripts', 'bm3_child_enqueue_styles', 20 );
